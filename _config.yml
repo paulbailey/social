@@ -1,0 +1,26 @@
+title: Paul Bailey
+description: >-
+  Personal blog of Paul Bailey.
+url: "https://paulbailey.social"
+baseurl: ""
+
+theme: minima
+minima:
+  skin: classic
+  social_links:
+    - platform: github
+      user_url: "https://github.com/paulbailey"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+permalink: /:year/:month/:day/:title/
+
+# Files/dirs Jekyll should not process into the built site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

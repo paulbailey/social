@@ -1,0 +1,10 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+
+# GitHub Pages builds from its own locked gem versions, so a locally
+# generated lockfile can drift from what actually gets deployed.
+Gemfile.lock
